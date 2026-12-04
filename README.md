@@ -16,7 +16,7 @@
 
 | 维度 | 内容 |
 | --- | --- |
-| 世界规模 | **36 个关卡**、**12 座城邦**、**10 种地貌**（云梦泽 / 翠篁幽林 / 玄铁荒原 / 九幽魔市 / 霜寂雪原 / 幽冥墓园 / 星陨之地 / 佛国遗迹 / 天工坊 / 龙脊山 / 浮空仙岛 …） |
+| 世界规模 | **36 个关卡**、**12 座城邦**、**10 种地貌** |
 | 玩法循环 | 开放世界探索 → 收集**天枢枢印** → 战斗 / 解谜 / 试炼 → **Boss 战**通关 → 下一地图 |
 | 战斗系统 | 轻击 / 重击、Q·E·R 三系神通、Shift 踏云步闪避、格挡、连招与精力/法力管理 |
 | 程序化生成 | 地形、植被、城邦、迷雾、粒子按世界坐标实时生成，斜 45° 等距呈现 |
@@ -31,47 +31,55 @@
 
 ## 视觉展示
 
-### 标题与界面
+### 标题与舆图
 
-| 标题界面 | 初入赤霞古城 | 战斗 HUD | 神通技能栏 | 舆图导航 |
-| :---: | :---: | :---: | :---: | :---: |
-| ![标题](./ui-title.jpg) | ![古城](./ui-city.jpg) | ![战斗](./ui-combat.jpg) | ![技能](./ui-skills.jpg) | ![舆图](./ui-map.jpg) |
+| 标题界面 | 舆图导航（十二城邦） |
+| :---: | :---: |
+| ![标题](./ui-title.jpg) | ![舆图](./ui-map.jpg) |
 
 ### 野外探索 · 十二城邦与多种地貌
 
+巡界使在斜 45° 开放世界中穿行，每座城邦拥有独立地貌与色调。
+
 | 赤霞古城 | 云梦水城 | 翠篁山城 | 玄铁要塞 |
 | :---: | :---: | :---: | :---: |
-| ![1](./world-01-chixia.jpg) | ![2](./world-02-yunmeng.jpg) | ![3](./world-03-cuizhu.jpg) | ![4](./world-04-xuantie.jpg) |
+| ![chixia](./world-chixia.jpg) | ![yunmeng](./world-yunmeng.jpg) | ![cuizhu](./world-cuizhu.jpg) | ![xuantie](./world-xuantie.jpg) |
 
 | 九幽魔市 | 霜寂雪城 | 幽冥墓城 | 星陨城 |
 | :---: | :---: | :---: | :---: |
-| ![5](./world-05-jiuyou.jpg) | ![6](./world-06-shuangji.jpg) | ![7](./world-07-youming.jpg) | ![8](./world-08-xingyun.jpg) |
+| ![jiuyou](./world-jiuyou.jpg) | ![shuangji](./world-shuangji.jpg) | ![youming](./world-youming.jpg) | ![xingyun](./world-xingyun.jpg) |
 
 | 佛国遗迹 | 天工坊 | 龙脊山城 | 浮空仙岛 |
 | :---: | :---: | :---: | :---: |
-| ![9](./world-09-foguo.jpg) | ![10](./world-10-tiangong.jpg) | ![11](./world-11-longji.jpg) | ![12](./world-12-fudao.jpg) |
+| ![foguo](./world-foguo.jpg) | ![tiangong](./world-tiangong.jpg) | ![longji](./world-longji.jpg) | ![fudao](./world-fudao.jpg) |
 
-### 战斗
+### 战斗 · 面对野兽
 
-| 轻重击连招 | Q·E·R 神通 | 玄铁荒原遭遇战 |
+轻击连招与 Q·E·R 神通，主角与敌人同框清晰。
+
+| 翠篁遭遇战 | 佛国遗迹激战 | 天工坊混战 |
 | :---: | :---: | :---: |
-| ![melee](./combat-melee.jpg) | ![skills](./combat-skills.jpg) | ![xuantie](./combat-xuantie.jpg) |
+| ![c1](./combat-cuizhu.jpg) | ![c2](./combat-foguo.jpg) | ![c3](./combat-tiangong.jpg) |
 
 ### 收集 · 天枢枢印
 
-![收集枢印](./collect-seal.jpg)
+枢印光柱自地而起，按 `F` 拾取，集齐十二枚以改写世界结局。
+
+![collect](./collect-seal.jpg)
 
 ### Boss 战 · 天枢试炼
 
-| Boss 登场（霜将·白狼） | 试炼交锋 |
-| :---: | :---: |
-| ![boss](./boss-shuangjiang.jpg) | ![bossfight](./boss-fight.jpg) |
+每关配有专属 Boss，登场时屏幕上方显示 Boss 血条。
 
-> 每个关卡都配有专属 Boss：赤瞳魔将·血目、断桥鬼母·白骨、水妖姬·洛神、九幽魔尊·无生、霜天魔将·玄冰、齿轮暴君·万齿、残佛·金身、仙庭执剑·白鹭，直至终章**万象天枢·归一**。
+| 霜将·白狼 | 水魅·青绫 | 机关师·墨线 |
+| :---: | :---: | :---: |
+| ![b1](./boss-18.jpg) | ![b2](./boss-6.jpg) | ![b3](./boss-24.jpg) |
+
+> 全部 36 关各配一名 Boss：赤瞳魔将·血目、断桥鬼母·白骨、九幽魔尊·无生、星陨魔·坠辉、齿轮暴君·万齿、残佛·金身、仙庭执剑·白鹭，直至终章**万象天枢·归一**。
 
 ### 实机游玩演示
 
-完整连贯演示（标题 → 入城 → 探索 → 战斗 → 神通 → 闪避 → 舆图 → Boss）见仓库根目录 `gameplay_demo.webm`，或 [下载观看](https://raw.githubusercontent.com/Nurburgring-Zhang/an-infinite-world-exploration-and-fighting-game-glm-5.4/main/gameplay_demo.webm)。
+完整连贯演示见仓库根目录 `gameplay_demo.webm`，或 [下载观看](https://raw.githubusercontent.com/Nurburgring-Zhang/an-infinite-world-exploration-and-fighting-game-glm-5.4/main/gameplay_demo.webm)。
 
 ---
 
@@ -80,9 +88,8 @@
 直接用浏览器打开 `index.html` 即可，无需服务器、无需联网、无需构建。
 
 ```bash
-# 任选其一
 open index.html          # macOS
-python3 -m http.server   # 或起一个静态服务后访问 http://localhost:8000
+python3 -m http.server   # 或起静态服务后访问 http://localhost:8000
 ```
 
 ## 关于截图
