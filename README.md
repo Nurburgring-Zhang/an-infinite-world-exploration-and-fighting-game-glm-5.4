@@ -35,7 +35,7 @@
 
 | 标题界面 | 舆图导航（十二城邦） |
 | :---: | :---: |
-| ![标题](./ui-title.jpg) | ![舆图](./ui-map.jpg) |
+| ![标题](./screenshots/ui-title.jpg) | ![舆图](./screenshots/ui-map.jpg) |
 
 ### 野外探索 · 十二城邦与多种地貌
 
@@ -43,15 +43,15 @@
 
 | 赤霞古城 | 云梦水城 | 翠篁山城 | 玄铁要塞 |
 | :---: | :---: | :---: | :---: |
-| ![chixia](./world-chixia.jpg) | ![yunmeng](./world-yunmeng.jpg) | ![cuizhu](./world-cuizhu.jpg) | ![xuantie](./world-xuantie.jpg) |
+| ![chixia](./screenshots/world-chixia.jpg) | ![yunmeng](./screenshots/world-yunmeng.jpg) | ![cuizhu](./screenshots/world-cuizhu.jpg) | ![xuantie](./screenshots/world-xuantie.jpg) |
 
 | 九幽魔市 | 霜寂雪城 | 幽冥墓城 | 星陨城 |
 | :---: | :---: | :---: | :---: |
-| ![jiuyou](./world-jiuyou.jpg) | ![shuangji](./world-shuangji.jpg) | ![youming](./world-youming.jpg) | ![xingyun](./world-xingyun.jpg) |
+| ![jiuyou](./screenshots/world-jiuyou.jpg) | ![shuangji](./screenshots/world-shuangji.jpg) | ![youming](./screenshots/world-youming.jpg) | ![xingyun](./screenshots/world-xingyun.jpg) |
 
 | 佛国遗迹 | 天工坊 | 龙脊山城 | 浮空仙岛 |
 | :---: | :---: | :---: | :---: |
-| ![foguo](./world-foguo.jpg) | ![tiangong](./world-tiangong.jpg) | ![longji](./world-longji.jpg) | ![fudao](./world-fudao.jpg) |
+| ![foguo](./screenshots/world-foguo.jpg) | ![tiangong](./screenshots/world-tiangong.jpg) | ![longji](./screenshots/world-longji.jpg) | ![fudao](./screenshots/world-fudao.jpg) |
 
 ### 战斗 · 面对野兽
 
@@ -59,13 +59,13 @@
 
 | 翠篁遭遇战 | 佛国遗迹激战 | 天工坊混战 |
 | :---: | :---: | :---: |
-| ![c1](./combat-cuizhu.jpg) | ![c2](./combat-foguo.jpg) | ![c3](./combat-tiangong.jpg) |
+| ![c1](./screenshots/combat-cuizhu.jpg) | ![c2](./screenshots/combat-foguo.jpg) | ![c3](./screenshots/combat-tiangong.jpg) |
 
 ### 收集 · 天枢枢印
 
 枢印光柱自地而起，按 `F` 拾取，集齐十二枚以改写世界结局。
 
-![collect](./collect-seal.jpg)
+![collect](./screenshots/collect-seal.jpg)
 
 ### Boss 战 · 天枢试炼
 
@@ -73,7 +73,7 @@
 
 | 霜将·白狼 | 水魅·青绫 | 机关师·墨线 |
 | :---: | :---: | :---: |
-| ![b1](./boss-18.jpg) | ![b2](./boss-6.jpg) | ![b3](./boss-24.jpg) |
+| ![b1](./screenshots/boss-18.jpg) | ![b2](./screenshots/boss-6.jpg) | ![b3](./screenshots/boss-24.jpg) |
 
 > 全部 36 关各配一名 Boss：赤瞳魔将·血目、断桥鬼母·白骨、九幽魔尊·无生、星陨魔·坠辉、齿轮暴君·万齿、残佛·金身、仙庭执剑·白鹭，直至终章**万象天枢·归一**。
 
